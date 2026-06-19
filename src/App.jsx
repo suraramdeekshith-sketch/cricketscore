@@ -1,9 +1,9 @@
 import { useEffect, useState } from "react";
 import "./App.css";
-import Players from "./Players";
-import ScoreBoard from "./ScoreBoard";
-import ControlPanel from "./ControlPanel";
-import MatchSummary from "./MatchSummary";
+import Players from "./components/Players";
+import ScoreBoard from "./components/ScoreBoard";
+import ControlPanel from "./components/ControlPanel";
+import MatchSummary from "./components/MatchSummary";
 import playersApi from "./services/playersApi";
 
 export default function App() {
