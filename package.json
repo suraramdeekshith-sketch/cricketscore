@@ -2,6 +2,7 @@
   "name": "myproj",
   "private": true,
   "version": "0.0.0",
+  "homepage": "https://suraramdeekshith-sketch.github.io/cricket",
   "type": "module",
   "scripts": {
     "dev": "vite",
